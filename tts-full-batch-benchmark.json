@@ -1,0 +1,15 @@
+{
+  "batch": 32,
+  "activation_checkpoint_frames": 64,
+  "longest_mel_frames": 748,
+  "seconds": [
+    3.262658099993132,
+    2.870111700001871,
+    3.1447082000086084
+  ],
+  "peak_allocated_GiB": 3.244689464569092,
+  "diagnostic_only": true,
+  "random_weights": true,
+  "selection": "longest available L2 training recordings",
+  "limitation": "No trained checkpoint or scientific score is produced; these timings are not a full-dataset runtime."
+}

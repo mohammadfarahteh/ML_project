@@ -1,0 +1,6 @@
+{
+  "cases_passed": 729,
+  "reference_file_sha256": "428e9bff379ca32e31826cb930239f59278b55ef1b1c0fb13070d7d0d0dd6a79",
+  "scope": "canonical-anchor equality, substitutions and deletions; shared DP alignment; no silence or insertion policy equivalence claimed",
+  "original_paper_evaluator_available": false
+}

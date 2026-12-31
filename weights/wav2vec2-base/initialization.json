@@ -1,0 +1,8 @@
+{
+  "repository": "facebook/wav2vec2-base",
+  "revision": "0b5b8e868dd84f03fd87d01f9c4ff0f080fecfe8",
+  "weights_file": "pytorch_model.bin",
+  "weights_sha256": "3249fe98bfc62fcbc26067f724716a6ec49d12c4728a2af1df659013905dff21",
+  "basis": "reference [27] public supervised recipe",
+  "exact_reconstruction_paper_initializer_verified": false
+}

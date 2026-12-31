@@ -1,0 +1,497 @@
+[
+  {
+    "path": "IMPLEMENTATION_NOTES.md",
+    "bytes": 6161,
+    "sha256": "913b3254d5d7fafe11bfd3dacf74941e32633cf567048469a01ce0b2a3ac2049"
+  },
+  {
+    "path": "Mispronunciation_Colab.ipynb",
+    "bytes": 7996,
+    "sha256": "455e8d627f9c99db2e1742dac70c2cf20fd96e6e60b3f53583f46ef106010f29"
+  },
+  {
+    "path": "README.md",
+    "bytes": 8170,
+    "sha256": "9f66a1eb24d6a8ca63ca9f2006841fd69b66ade2d6a9bb46335584790f1aab7d"
+  },
+  {
+    "path": "Start_Baselines.cmd",
+    "bytes": 429,
+    "sha256": "577f67f84c7661e1d8112af5b507602ee5704fbef6c1a80131466cc0eaf25e88"
+  },
+  {
+    "path": "Start_Training.cmd",
+    "bytes": 434,
+    "sha256": "86f94b3825eb0a3d39d333d18b061b49c8736752da1e1da4b3bd154beccd8c74"
+  },
+  {
+    "path": "Start_Week_Plan.cmd",
+    "bytes": 581,
+    "sha256": "ce4fa72c55c356c83081ac368b012d1e63a1ff4402b1288b1aedfde2d9ec9563"
+  },
+  {
+    "path": "THIRD_PARTY.md",
+    "bytes": 1437,
+    "sha256": "c83d352c4a0a9529321a508e399d7fcedcdae4ad8a6ea1728c000b124eb23502"
+  },
+  {
+    "path": "benchmark_tts.py",
+    "bytes": 2748,
+    "sha256": "1271724abe091b957f7d825fa1c6bd195405082bd61621f5ac9203f898c86a9f"
+  },
+  {
+    "path": "core.py",
+    "bytes": 22127,
+    "sha256": "9bdf9b9632aa114635345e4f20e96d803124a591c4584df59e412c5420458c6b"
+  },
+  {
+    "path": "crosscheck_evaluator.py",
+    "bytes": 2290,
+    "sha256": "3bc1d275b7ccfb67d3150a13aa04d9d27a83193b16535a1517f2373770050d36"
+  },
+  {
+    "path": "data.py",
+    "bytes": 4048,
+    "sha256": "2aff65ea13fc48a2974225c062dd8d9a30a77bc6fd79aded6f80a0db4c1a0a8f"
+  },
+  {
+    "path": "evaluation.py",
+    "bytes": 6565,
+    "sha256": "30f4b0b2f144254f4ffe1c7db79158dc5f169384aeff260f96855f710b5514ca"
+  },
+  {
+    "path": "evaluator-crosscheck.json",
+    "bytes": 314,
+    "sha256": "8a634fb3e62e8b58780bd3f689b74918e90ea1da3a1ce04015c4e087cf63fc49"
+  },
+  {
+    "path": "fast_tts.py",
+    "bytes": 6993,
+    "sha256": "e0bc11887160da3d75acd785ce90b6be1cfd7af73e6bfe41bad62eb34ccb83e6"
+  },
+  {
+    "path": "gpu-preflight-longest.json",
+    "bytes": 1011,
+    "sha256": "dbbeaecd67150a120fff31bc6c4538a6a64420ffed580472b4a294d5644b4925"
+  },
+  {
+    "path": "gpu-preflight.json",
+    "bytes": 1010,
+    "sha256": "9cec9e7904f6839ce50309e730eb9f4af8bb40da796c82039d6cb2060a206156"
+  },
+  {
+    "path": "gpu_preflight.py",
+    "bytes": 4100,
+    "sha256": "a4142b0017e8627733ab52de93bb3db7413d3545f110b42bc47bcdc5ef3632a4"
+  },
+  {
+    "path": "infer.py",
+    "bytes": 2656,
+    "sha256": "a6e489ac8eeeab4b890c57b814560d4f994757bd8b3ce2dc9fad6f40a2832eae"
+  },
+  {
+    "path": "metrics.py",
+    "bytes": 4105,
+    "sha256": "416828b18bde8a8fb6afb4cb354863d9174fd96a00521e1a59537e144414f0d3"
+  },
+  {
+    "path": "models.py",
+    "bytes": 3678,
+    "sha256": "8bf86b5732c9c39e52d67317ddf43d50e2e91c9de3d3c875dfea3e1e01a10bf8"
+  },
+  {
+    "path": "mt_warmstart.py",
+    "bytes": 6706,
+    "sha256": "96a6ee83274a179e64adaa8aff266bfeabc66db6c40b9dc35be582916da14d77"
+  },
+  {
+    "path": "mt_warmstart_4epochs.py",
+    "bytes": 7264,
+    "sha256": "f12d5d110c6bce4f7b8eedbc6a974bfaefde1b8406735f8e4bd723ecd4847b21"
+  },
+  {
+    "path": "reference_augmentation.py",
+    "bytes": 35272,
+    "sha256": "a5e30dc046f5433b3d8e44dca104eb777405e77ff4dd761d30f37900811eeec1"
+  },
+  {
+    "path": "references/LICENSE-Mu-Y.txt",
+    "bytes": 1062,
+    "sha256": "7860e5f579ad0850a3b10b289b89657cf0122c88687b5170d66219368f653820"
+  },
+  {
+    "path": "references/LICENSE-SpeechBrain.txt",
+    "bytes": 11358,
+    "sha256": "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c"
+  },
+  {
+    "path": "references/acoustic-train.yaml",
+    "bytes": 3354,
+    "sha256": "575b9212d4853e8aa4d8b2bb77166d242f710b59f14a437ac42bce6b8969d0cd"
+  },
+  {
+    "path": "references/arpa_phonemes",
+    "bytes": 271,
+    "sha256": "d1d661ddcbd8978258e5adbdf6e4a5937c2b6e2be01c6995426344409060b066"
+  },
+  {
+    "path": "references/authors-readme.md",
+    "bytes": 112,
+    "sha256": "ee17a1608549f468daa2915c6311bc07ae2dc72a95ec884f88c1c77891f7edaf"
+  },
+  {
+    "path": "references/l2arctic_prepare.py",
+    "bytes": 10866,
+    "sha256": "69419d320fdc4b7e4cad44a0bef9a4c7aa28aa3cc5b2ae9785d39dd0c0247272"
+  },
+  {
+    "path": "references/mpd_eval_reference.py",
+    "bytes": 13628,
+    "sha256": "428e9bff379ca32e31826cb930239f59278b55ef1b1c0fb13070d7d0d0dd6a79"
+  },
+  {
+    "path": "references/mpl-train.yaml",
+    "bytes": 3671,
+    "sha256": "fa7e433e116a562f6d7f3f39f6cb1eeda718cc239c5d463a7bac12bc0e1444a8"
+  },
+  {
+    "path": "references/source-provenance.json",
+    "bytes": 2617,
+    "sha256": "c2c7c0ec10a1f59ef691a727814963ff447bf7a8749704c6237b0df4ec6b0e8b"
+  },
+  {
+    "path": "references/train_reference.py",
+    "bytes": 16442,
+    "sha256": "dcb4fc5469296bccc9a0df99c1bbf0226a41b152120259ff4113265fb045bcae"
+  },
+  {
+    "path": "replicate.py",
+    "bytes": 8213,
+    "sha256": "d454fe09602c8ccc3d4a11b43402e983da013fb50880633251b95f1908a5543b"
+  },
+  {
+    "path": "report/Phase3_Final_Report.docx",
+    "bytes": 181680,
+    "sha256": "92978b7034305ad4c4cf57c96e0e4d72b20d529e79f25ba521f6e40c289826a2"
+  },
+  {
+    "path": "report/Phase3_Final_Report.pdf",
+    "bytes": 232156,
+    "sha256": "8138c855714e02a3dc8048a2f191c1dd3e693b2b57c242dc16ebcddf1fdd1ce1"
+  },
+  {
+    "path": "report/Phase3_Verification.txt",
+    "bytes": 840,
+    "sha256": "9aeffb3a136d4a06de0453e1787ea21a4aac37bddbb9577dc37147d0a8acf1f6"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 143,
+    "sha256": "01c5b2ed6da6f42ed5fedbb3485b9a73c652c130ee41d7458f4972312d6338cc"
+  },
+  {
+    "path": "runs/last-invocation.json",
+    "bytes": 125,
+    "sha256": "8fe11802a825e884d11e11a5de7df7cc0172621a7ef5c73b2be9d393c9c0936f"
+  },
+  {
+    "path": "runs/progress-report.md",
+    "bytes": 648,
+    "sha256": "096f4037ad219146d59163fb9bd118374896e0824883e73b201efed300ef4f09"
+  },
+  {
+    "path": "runs/seen/acoustic-initialization.json",
+    "bytes": 350,
+    "sha256": "c8cd59a123e348ea284ee355e1f248a9a356c1c2c5d7383bbdcad5cf76c78d1d"
+  },
+  {
+    "path": "runs/seen/acoustic_best.pt",
+    "bytes": 379418404,
+    "sha256": "fb1063cf5535aeb2fdba159df448dfe4466c104ead7e614e8083afcb6f6d7a88"
+  },
+  {
+    "path": "runs/seen/cache.json",
+    "bytes": 2166,
+    "sha256": "cfaac0a4d1c4929f713b3b7f8be7a0a09a07ff66ee92a523c540ecf6617070e3"
+  },
+  {
+    "path": "runs/seen/comparison.csv",
+    "bytes": 1376,
+    "sha256": "cd5a2fbb52dfa59d7e34c3cff025ca026bc28c3fbb8c675a369bd838444e2f29"
+  },
+  {
+    "path": "runs/seen/comparison.json",
+    "bytes": 7615,
+    "sha256": "a428b17ec443cfdb18496342066d1c335d7e5d1e6d989a41da80e149797697a9"
+  },
+  {
+    "path": "runs/seen/ctc-only/best.pt",
+    "bytes": 96233818,
+    "sha256": "30fb267a939763086ff7ff62405f33d3cacc458087762090a6df223e3df7d6c3"
+  },
+  {
+    "path": "runs/seen/ctc-only/test_metrics.json",
+    "bytes": 187878,
+    "sha256": "4acf114558f947403a9fb7b1d2d53cce371a7ea9d426c6c5144a9a1ce140ba22"
+  },
+  {
+    "path": "runs/seen/ctc-only/training-provenance.json",
+    "bytes": 2218,
+    "sha256": "312bd6fc6f95b9658728aa3c1a488056d16419589201c8baa92d3744e7772f9d"
+  },
+  {
+    "path": "runs/seen/experiment.json",
+    "bytes": 2341,
+    "sha256": "575ec6346bb2595022f4b8d287345c3bcc5576b7dddddfaabf6e9720530b07dc"
+  },
+  {
+    "path": "runs/seen/history.jsonl",
+    "bytes": 1287379,
+    "sha256": "f1718f34856c408dc53798a1828810332a92c7c46450db87f2109f8c074cd3d5"
+  },
+  {
+    "path": "runs/seen/multi-task/best.pt",
+    "bytes": 96234202,
+    "sha256": "92b6d8c75eda75d9ea0e69ece21563314e883293d7a4b2aa93588f20f5ed0c1f"
+  },
+  {
+    "path": "runs/seen/multi-task/test_metrics.json",
+    "bytes": 188087,
+    "sha256": "5b435ad130b16d3f1662028cfefa71c349ab2c36f0992479a318f7d8ce77851c"
+  },
+  {
+    "path": "runs/seen/multi-task/training-provenance.json",
+    "bytes": 2593,
+    "sha256": "34adfe8bccba8a6bbaba3ffd4516c400ab127ca39d747b67420e2bf4972216f3"
+  },
+  {
+    "path": "runs/seen/multi-task/tts_frozen.pt",
+    "bytes": 144765307,
+    "sha256": "5d657c558e1dda7a9bc23f8adc41bdcd6824b9050756b21235bcca7d9ae6dce3"
+  },
+  {
+    "path": "runs/seen/split.json",
+    "bytes": 25472918,
+    "sha256": "ff0668f2c8bef36be3475be8b4b444b8915a7ee8467ff3aa101078f86ad44aad"
+  },
+  {
+    "path": "runs/seen/training-curves.png",
+    "bytes": 52409,
+    "sha256": "6d36dea585e5cbc5fd963e194f297c9cadde489f85993e78242dd2b56feaa611"
+  },
+  {
+    "path": "runs/source-digests.json",
+    "bytes": 4194,
+    "sha256": "a8c23e0f7e4f34356cd6f688946016f5be6e617c0da16759ad485834b0ceb55b"
+  },
+  {
+    "path": "runs/unseen/acoustic-initialization.json",
+    "bytes": 350,
+    "sha256": "c8cd59a123e348ea284ee355e1f248a9a356c1c2c5d7383bbdcad5cf76c78d1d"
+  },
+  {
+    "path": "runs/unseen/acoustic_best.pt",
+    "bytes": 379418404,
+    "sha256": "ffa6d1fd8841ecf23edc547b7796d1d22911680c3d9078247092866bf802f4c8"
+  },
+  {
+    "path": "runs/unseen/cache.json",
+    "bytes": 2168,
+    "sha256": "6f129db773eadb74802ecf6d1f97ffa7ceff72eb84288815dd64ca02b0a0ffbf"
+  },
+  {
+    "path": "runs/unseen/comparison.csv",
+    "bytes": 1391,
+    "sha256": "b79e3b906a9670fa2400578ba54a1e068e2a20eb46d24726e061502fb9c51c24"
+  },
+  {
+    "path": "runs/unseen/comparison.json",
+    "bytes": 7638,
+    "sha256": "6ff776dda21d435ff581979a9d28b88642aeb8bfb44ced1b45a90bf85a329b2d"
+  },
+  {
+    "path": "runs/unseen/ctc-only/best.pt",
+    "bytes": 96233818,
+    "sha256": "999d2a36cd583c44a3e57a02be1de8cf2aa8d0ebc41ba6755c14d53c9dc7fce7"
+  },
+  {
+    "path": "runs/unseen/ctc-only/test_metrics.json",
+    "bytes": 188137,
+    "sha256": "2f8f1ef032feccd1c17ce5c8b3cb403f87a53778e898cbc604cfca7da0dd8111"
+  },
+  {
+    "path": "runs/unseen/ctc-only/training-provenance.json",
+    "bytes": 2220,
+    "sha256": "a4851769d77f7086dd60ec7474d99d06203df7cbcd97384b4144b62d17d90791"
+  },
+  {
+    "path": "runs/unseen/experiment.json",
+    "bytes": 2343,
+    "sha256": "f50ebb0510832d96b1b450c9280c5d1b2dbef1ed25458946332d2cbb51a3ec4b"
+  },
+  {
+    "path": "runs/unseen/history.jsonl",
+    "bytes": 9947776,
+    "sha256": "5110e95180005a89bbf2e6a9a464078e29625edcdd6c6f65a7495ef18674a8af"
+  },
+  {
+    "path": "runs/unseen/multi-task-backup-2epochs/best.pt",
+    "bytes": 96234202,
+    "sha256": "8179e4350c395d56ff604a35db658a5e1bf1777bd8d5e9b3b7fc8b54e208b214"
+  },
+  {
+    "path": "runs/unseen/multi-task-backup-2epochs/test_metrics.json",
+    "bytes": 187440,
+    "sha256": "a8f1c277f21653c4441dd40646659f021e453b24eadf08a2aec212ed2d6e5b2d"
+  },
+  {
+    "path": "runs/unseen/multi-task-backup-2epochs/training-provenance.json",
+    "bytes": 2596,
+    "sha256": "e5ae02a7048a4cec9c063b6331bb5b2509720f26c4bfd73e9fa84d1fca899c12"
+  },
+  {
+    "path": "runs/unseen/multi-task-backup-2epochs/tts_frozen.pt",
+    "bytes": 144765307,
+    "sha256": "07685c9d66fd101db817fc880bf3af95441535bbc75c5f2b2c204d08d70f0b34"
+  },
+  {
+    "path": "runs/unseen/multi-task-original/best.pt",
+    "bytes": 96234010,
+    "sha256": "d3ae06c1b864d6416cf94f20778135fbacf6a6bcb393a3b9cc70c1c7e12a0082"
+  },
+  {
+    "path": "runs/unseen/multi-task-original/test_metrics.json",
+    "bytes": 156854,
+    "sha256": "25242ef092d70bc31af459ae1b49f5bcb08162b3d7ef8214ea6f30a21f759be2"
+  },
+  {
+    "path": "runs/unseen/multi-task-original/training-provenance.json",
+    "bytes": 2386,
+    "sha256": "7671c5962a7f132e6075c5154feff48d619c6726faf3e29389aa84d532c16e30"
+  },
+  {
+    "path": "runs/unseen/multi-task-original/tts_frozen.pt",
+    "bytes": 144765307,
+    "sha256": "07685c9d66fd101db817fc880bf3af95441535bbc75c5f2b2c204d08d70f0b34"
+  },
+  {
+    "path": "runs/unseen/multi-task/best.pt",
+    "bytes": 96232986,
+    "sha256": "e65262c691acbb04ab99de523674e3b25c3b9c6eef09a23e30170f14b8997a07"
+  },
+  {
+    "path": "runs/unseen/multi-task/test_metrics.json",
+    "bytes": 187700,
+    "sha256": "4f4765c3b3738a72fe4b9dacab4b2f65060b27ef5a6efcf3c3922a388bce9869"
+  },
+  {
+    "path": "runs/unseen/multi-task/training-provenance.json",
+    "bytes": 2596,
+    "sha256": "9c8cb8f487aef88b3a8af2248d2ec48928f1c0a9f9859c5f9c8a9e2ff4d768d0"
+  },
+  {
+    "path": "runs/unseen/multi-task/tts_frozen.pt",
+    "bytes": 144765307,
+    "sha256": "07685c9d66fd101db817fc880bf3af95441535bbc75c5f2b2c204d08d70f0b34"
+  },
+  {
+    "path": "runs/unseen/split.json",
+    "bytes": 24412114,
+    "sha256": "21cbcfeb14d85f9b3372ec4d4a5b69903a7e96abf0cb09b7f09231c83f2c1ced"
+  },
+  {
+    "path": "runs/unseen/training-curves.png",
+    "bytes": 53361,
+    "sha256": "6f37e6785b0b6155d9c59112669cf6600f725fb893335d612d1518412615ccb0"
+  },
+  {
+    "path": "start_training.py",
+    "bytes": 1006,
+    "sha256": "767096021761284ccaa76e9acde95a5c2cad760c4929e3d9be2e0046a41e0be1"
+  },
+  {
+    "path": "state.py",
+    "bytes": 2839,
+    "sha256": "15f379595365a2c73095e5a18b00a255a897f8fbcf642547a081dfe7a4a7cdfc"
+  },
+  {
+    "path": "test_fast_tts.py",
+    "bytes": 2326,
+    "sha256": "822f0dce1df1a7c55bfb3703e391579a07b0b5bb5384bd45cc548a4b2968be63"
+  },
+  {
+    "path": "test_replication.py",
+    "bytes": 9460,
+    "sha256": "886a765aaa9b08a6bd00946bbdb12ea0e5ea2a26872a8d9a165e0e764f6975fc"
+  },
+  {
+    "path": "training.py",
+    "bytes": 20804,
+    "sha256": "4a54dc1ef32f703311567c9cd7e7effcaba84ed0ecbe4f500bab7e65b38afb65"
+  },
+  {
+    "path": "tts-full-batch-benchmark.json",
+    "bytes": 462,
+    "sha256": "516ef33b5c3ffc3cf59279c2094a9badcc0115e5e9e231f0ae0a176e051108c6"
+  },
+  {
+    "path": "tts-random-batch-benchmark.json",
+    "bytes": 430,
+    "sha256": "f659b338e4a41a9289cdc23831667bba6ddae034997e74fff71611d3decca13f"
+  },
+  {
+    "path": "vocoder.py",
+    "bytes": 1874,
+    "sha256": "e92a9f7d4af68e1be2a6d9b19de580a2066ee3219b4f9e5688782c6cda3b9401"
+  },
+  {
+    "path": "week_plan.py",
+    "bytes": 2360,
+    "sha256": "fc51bccf1c1e6ac5e46c5497c571e6b53ad664b8f9850644874a70f875db6579"
+  },
+  {
+    "path": "weights/ge2e.pt",
+    "bytes": 17090379,
+    "sha256": "39373b86598fa3da9fcddee6142382efe09777e8d37dc9c0561f41f0070f134e"
+  },
+  {
+    "path": "weights/wav2vec2-base/.cache/huggingface/.gitignore",
+    "bytes": 1,
+    "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1"
+  },
+  {
+    "path": "weights/wav2vec2-base/.cache/huggingface/CACHEDIR.TAG",
+    "bytes": 195,
+    "sha256": "e8893e2dcb3f4545ef67a0a5b7b769113d38eef1aa61c7c7ba14659b02af955f"
+  },
+  {
+    "path": "weights/wav2vec2-base/.cache/huggingface/download/config.json.metadata",
+    "bytes": 104,
+    "sha256": "660f3bfc145953e526b83c24e57e24c46a564e3cf30f6695a18af3dff4072831"
+  },
+  {
+    "path": "weights/wav2vec2-base/.cache/huggingface/download/pytorch_model.bin.metadata",
+    "bytes": 127,
+    "sha256": "72f8722d1ba67603cf97f80cb59c5ebdbaffa5d3736bf545151bd67e2092cdd5"
+  },
+  {
+    "path": "weights/wav2vec2-base/.cache/huggingface/trees/0b5b8e868dd84f03fd87d01f9c4ff0f080fecfe8.json",
+    "bytes": 1096,
+    "sha256": "13ebc076c19efb215755ce8b067ef17e545f7adab8bbd0d1285591fac901ffe1"
+  },
+  {
+    "path": "weights/wav2vec2-base/config.json",
+    "bytes": 1842,
+    "sha256": "4937977e24d12d1bba70cdce8709c3c04807a8e4ae8ddac4229c48c436ae99ae"
+  },
+  {
+    "path": "weights/wav2vec2-base/initialization.json",
+    "bytes": 350,
+    "sha256": "c8cd59a123e348ea284ee355e1f248a9a356c1c2c5d7383bbdcad5cf76c78d1d"
+  },
+  {
+    "path": "weights/wav2vec2-base/pytorch_model.bin",
+    "bytes": 380267417,
+    "sha256": "3249fe98bfc62fcbc26067f724716a6ec49d12c4728a2af1df659013905dff21"
+  }
+]

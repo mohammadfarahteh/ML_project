@@ -1,0 +1,8 @@
+torch>=2.8,<3
+transformers>=5.15,<5.16
+huggingface_hub>=1.5,<2
+numpy>=1.26,<3
+scipy>=1.14,<2
+safetensors>=0.4
+matplotlib>=3.8,<4
+packaging>=23

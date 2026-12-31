@@ -1,0 +1,30 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3060 Ti",
+  "results": [
+    {
+      "stage": "baseline_microbatch_4_width_512",
+      "seconds": 0.565459200006444,
+      "loss": 15.371185302734375,
+      "peak_allocated_GiB": 0.4779362678527832,
+      "diagnostic_only": true,
+      "random_model_weights": true
+    },
+    {
+      "stage": "sequential_microbatch_4_width_512",
+      "seconds": 2.401094999993802,
+      "loss": 8.689340591430664,
+      "peak_allocated_GiB": 0.9131665229797363,
+      "diagnostic_only": true,
+      "random_model_weights": true
+    },
+    {
+      "stage": "acoustic_actual_batch_16_base_12_layers",
+      "seconds": 1.1271391000045696,
+      "loss": 16.81812286376953,
+      "peak_allocated_GiB": 2.1390981674194336,
+      "diagnostic_only": true,
+      "random_model_weights": true
+    }
+  ],
+  "limitation": "One batch per stage, random weights, existing inputs: verifies execution and sampled memory, not model quality, all sequence lengths, or epoch runtime."
+}
